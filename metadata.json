@@ -1,0 +1,6 @@
+{
+  "name": "Financial Literacy Companion | Team Vortex",
+  "description": "Interest, budgeting, credit, and digital payment safety explained in plain, everyday language for students.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
